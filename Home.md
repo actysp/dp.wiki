@@ -1,5 +1,6 @@
 # Wiki
 
-* Server - Golang
-* Front - Angular 2
-* Database - MongoDB
+* Golang -
+* Angular -
+* MongoDB -
+* Node.js - v.6.10.2
